@@ -1,0 +1,34 @@
+{
+  "format": 1,
+  "id": "prob-nest-tr-probe",
+  "name": "Tomb Raider I–III Companion",
+  "version": "1.0.0",
+  "author": "Prob Nest",
+  "description": "Dual-screen HUD for Tomb Raider I–III Remastered. Live health, air, weapons, ammunition, medipacks and flares, plus TR I statistics. Automatic chapter detection, Italian/English, read-only telemetry. Compatible Steam build only.",
+  "games": [
+    {
+      "steam": 2478970
+    }
+  ],
+  "page": "page/index.html",
+  "link": {
+    "listen": "tcp://127.0.0.1:24783",
+    "framing": "lines",
+    "token": true
+  },
+  "install": {
+    "files": [
+      {
+        "from": "game/probnest-tr-probe.exe",
+        "to": "probnest-tr-probe.exe"
+      }
+    ],
+    "exe": {
+      "replace": "tomb123.exe",
+      "with": "probnest-tr-probe.exe"
+    }
+  },
+  "permissions": [
+    "game-files:read"
+  ]
+}
