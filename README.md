@@ -3,6 +3,9 @@
 An unofficial dual-screen HUD by **Prob Nest** for Tomb Raider I–III Remastered Starring Lara Croft, using DroidDeck on compatible dual-screen Android handhelds.
 
 [Italiano](README.it.md) · [Build and testing](BUILD.md) · [Changelog](CHANGELOG.md)
+<p align="center">
+  <img src="docs/tomb-raider-i-iii.png" alt="Tomb Raider I–III Companion on AYN Thor" width="650">
+</p>
 
 ## Features
 
