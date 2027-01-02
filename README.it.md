@@ -3,6 +3,9 @@
 Companion non ufficiale per il secondo schermo di Tomb Raider I–III Remastered, sviluppata da **Prob Nest** per DroidDeck.
 
 [English](README.md) · [Compilazione e test](BUILD.md)
+<p align="center">
+  <img src="docs/tomb-raider-i-iii.png" alt="Tomb Raider I–III Companion on AYN Thor" width="650">
+</p>
 
 ## Funzioni
 
